@@ -1,0 +1,4 @@
+services:
+  mysql:
+    ulimits:
+      nofile: 262144

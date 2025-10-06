@@ -1,0 +1,3 @@
+services:
+  mysql:
+    # macOS-specific options go here if needed

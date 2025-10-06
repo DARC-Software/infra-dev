@@ -1,0 +1,7 @@
+networks:
+  devnet:
+    name: ${COMPOSE_PROJECT_NAME:-infra_dev}_net
+
+volumes:
+  mysql_data:
+    name: ${MYSQL_VOLUME_NAME:-mysql_local_data}
